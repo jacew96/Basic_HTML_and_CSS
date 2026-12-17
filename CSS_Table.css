@@ -1,0 +1,19 @@
+table {
+	border: 8px solid sienna;
+}
+h1 {
+	background-color: sienna;
+	color: black;
+}
+td:hover {
+	background-color: blue;
+	color: yellow;
+}
+tr,th {
+	background-color: Gray;
+	color: black;
+}
+tr,td {
+	background-color: purple;
+	color: black;
+}
